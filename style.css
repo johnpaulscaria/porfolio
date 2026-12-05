@@ -290,3 +290,47 @@ button.story-read {
   }
 }
 ```
+
+
+/* Chess interest cards */
+.interest-chess .interest-icon {
+  font-family: "Segoe UI Symbol", "DejaVu Sans", serif;
+  font-size: 34px;
+}
+.interest-chesscom {
+  background: linear-gradient(145deg, #202d24, #20231d) !important;
+}
+.chesscom-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 22px;
+  color: #81b64c;
+}
+.chesscom-knight {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 9px;
+  background: #81b64c;
+  color: #172018;
+  font: 30px/1 "Segoe UI Symbol", "DejaVu Sans", serif;
+}
+.chesscom-word {
+  color: #f1f3ed;
+  font: 700 21px var(--sans);
+  letter-spacing: -1px;
+}
+.chesscom-word span { color: #81b64c; }
+.interest-link {
+  margin-top: auto;
+  padding-top: 18px;
+  color: #a8d36d;
+  font: 10px var(--mono);
+  text-decoration: none;
+}
+.interest-link:hover { color: var(--lime); }
+@media(min-width:901px) {
+  .interest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
