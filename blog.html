@@ -47,6 +47,55 @@
 </header>
 
 <main>
+<section class="section wrap blog-section">
+  <article class="story-card">
+    <div class="story-top">
+      <span class="story-tag">PERSONAL ESSAY · LIFE &amp; GROWTH</span>
+      <span class="story-number">01</span>
+    </div>
+    <h2>Everything All at Once!</h2>
+    <p class="story-intro">What happens when the life you dreamed of turns out to be nothing like you imagined?</p>
+    <p class="story-description">
+      My first job took me from Kerala to Ahmedabad, alone, with big ambitions and plenty
+      of confidence. Reality had other plans. This is a story about uncomfortable beginnings,
+      homesickness, adapting to change, and discovering that sometimes the biggest
+      transformation happens within us.
+    </p>
+    <button type="button" class="button story-read" onclick="
+      const summary = document.getElementById('story-summary');
+      summary.hidden = !summary.hidden;
+      this.textContent = summary.hidden ? 'Read the story ↓' : 'Show less ↑';
+    ">Read the story ↓</button>
+    <div id="story-summary" hidden>
+      <div class="story-summary">
+        <h3>The story behind the story</h3>
+        <p>
+          My journey began with a three-day train ride from Kerala to Ahmedabad
+          for my first corporate job. Excited to live independently, travel and
+          meet successful people, I was unprepared for the challenges ahead.
+        </p>
+        <p>
+          Language barriers, difficult accommodation, illness and loneliness
+          made me question whether I belonged there. Many times, I wanted to
+          quit and return home.
+        </p>
+        <p>
+          Gradually, friendships, movies, prayer and discovering Brazilian
+          Jiu-Jitsu helped me adapt. I began to feel more confident, even
+          though life wasn't suddenly perfect.
+        </p>
+        <p>
+          The biggest lesson was that the situation around me had not changed
+          as much as I had. I learned to face discomfort, trust myself and
+          keep going. What initially felt impossible became an experience
+          that shaped me.
+        </p>
+        <p class="story-quote">“This too shall pass.”</p>
+      </div>
+    </div>
+  </article>
+</section>
+
   <section class="section wrap blog-section">
     <div class="blog-heading">
       <h2>Books on my shelf</h2>
