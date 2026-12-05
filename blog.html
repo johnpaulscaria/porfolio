@@ -32,6 +32,9 @@
     .review-content{min-width:0}
     .book-card{overflow:hidden}
     .book-cover{width:100%;height:210px;object-fit:contain;object-position:center;background:#252820;padding:12px}
+    .book-cover-placeholder{width:100%;height:210px;background:#252820;border:1px solid #454a3c;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;text-align:center;color:#d7dacd}
+    .book-cover-placeholder span{font:10px var(--mono);letter-spacing:1px;color:var(--lime);margin-bottom:14px}
+    .book-cover-placeholder strong{font:600 22px/1.15 var(--display)}
     .book-card h3{margin-top:22px}
     .book-link{display:inline-block;margin-top:14px;font:10px var(--mono);letter-spacing:1px;color:var(--lime);text-decoration:none}
     @media(max-width:560px){.review-layout{grid-template-columns:92px minmax(0,1fr);gap:16px}.review-card{padding:18px}.review-card h3{font-size:22px}}
@@ -154,8 +157,8 @@
         <p>MY READING NOTES · PERSONAL REFLECTIONS</p>
       </div>
       <div class="review-list">
-        <article class="review-card">
-          <span class="book-kicker">01 / MINDSET</span>
+        <article class="review-card" id="review-cant-hurt-me">
+          <div class="review-layout"><img class="review-cover" src="https://thebookshopccs.com/cdn/shop/products/23_925e2e31-167b-4df1-aaa4-858ae8094319.png?v=1677719375&width=1024" alt="Cover of Can’t Hurt Me by David Goggins" loading="lazy"><div class="review-content"><span class="book-kicker">01 / MINDSET</span>
           <h3>Can’t Hurt Me: Master Your Mind and Defy the Odds</h3>
           <div class="review-meta">DAVID GOGGINS · RATING 4/5 · FINISHED NOVEMBER 2025</div>
           <p>David Goggins' <em>Can't Hurt Me</em> was one of the first 300+ books that I have read. It was when I was in college, and I saw the book in the hands of one of my friends and started reading it. The first 50+ pages were easy, but since I didn't have a habit of reading every day, I read it slowly, on and off. I would read so many pages when I started, then take a break for weeks and pick it up again whenever I felt like reading.</p>
@@ -166,8 +169,8 @@
           </div></div>
         </article>
 
-        <article class="review-card">
-          <span class="book-kicker">02 / BUSINESS &amp; LEADERSHIP</span>
+        <article class="review-card" id="review-hard-thing">
+          <div class="review-layout"><img class="review-cover" src="https://thebookshopccs.com/cdn/shop/products/27.png?v=1677115280&width=1080" alt="Cover of The Hard Thing About Hard Things by Ben Horowitz" loading="lazy"><div class="review-content"><span class="book-kicker">02 / BUSINESS &amp; LEADERSHIP</span>
           <h3>The Hard Thing About Hard Things</h3>
           <div class="review-meta">BEN HOROWITZ · FINISHED FEBRUARY 2025</div>
           <p>“The Hard Thing About Hard Things” by Ben Horowitz is a book I read mainly because of the hype it had on social media. Suddenly, all the main guys were talking about the book, and that made me want to read it. It's also a kind of biography, like <em>Can't Hurt Me</em>, but this one is more of a business biography.</p>
@@ -178,8 +181,8 @@
           </div></div>
         </article>
 
-        <article class="review-card">
-          <span class="book-kicker">03 / FAITH &amp; REASON</span>
+        <article class="review-card" id="review-god-in-us">
+          <div class="review-layout"><div class="review-cover-placeholder"><span>BOOK COVER</span><strong>God in Us</strong></div><div class="review-content"><span class="book-kicker">03 / FAITH &amp; REASON</span>
           <h3>God in Us — A Progressive Revelation</h3>
           <div class="review-meta">DR. MANOJ KUMAR KHATORE · RATING 5/5 · FINISHED DECEMBER 2026</div>
           <p>The book clears up many fundamental doubts about faith and God through practicality rather than blind answers, which I personally believe only make things more difficult to understand. I think the best way to understand something is to approach it academically and understand it from its fundamentals. This book does that quite well.</p>
