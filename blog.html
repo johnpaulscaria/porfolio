@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Articles, reading notes and ideas from S John Paul.">
+  <title>Blog — S John Paul</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .blog-intro{max-width:720px;color:#b9bdb1;font-size:16px;line-height:1.8}
+    .blog-section{padding-top:75px}
+    .blog-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+    .blog-heading h2{font:600 clamp(30px,4vw,44px)/1.15 var(--display);letter-spacing:-1.5px;margin:0}
+    .blog-heading p{font:10px var(--mono);letter-spacing:1px;color:var(--muted);margin:0}
+    .book-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    .book-card{min-height:290px;padding:25px;background:#1c1f19;border:1px solid #353a2e;display:flex;flex-direction:column}
+    .book-kicker{font:10px var(--mono);letter-spacing:1px;color:var(--lime)}
+    .book-card h3{font:600 24px/1.25 var(--display);letter-spacing:-.7px;margin:35px 0 7px}
+    .book-author{font-size:12px;color:#aeb3a5}
+    .book-card p{font-size:13px;line-height:1.8;color:#b7bbae;margin-top:20px}
+    .book-status{margin-top:auto;padding-top:20px;font:9px var(--mono);letter-spacing:1px;color:#929889}
+    .blog-note{margin-top:34px;padding:22px 24px;border-left:2px solid var(--lime);background:#171a15;color:#aeb3a5;font-size:13px;line-height:1.8}
+    @media(max-width:800px){.book-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.book-grid{grid-template-columns:1fr}.blog-heading{display:block}.blog-heading p{margin-top:12px}}
+  </style>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">SJP<span>·</span></a>
+  <div class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="professional.html">Work</a>
+    <a href="personal.html">Personal</a>
+    <a class="active" href="blog.html">Blog</a>
+    <a class="navcta" href="S_John_Paul_Resume.pdf" download>Resume ↗</a>
+  </div>
+</nav>
+
+<header class="page-hero wrap">
+  <span class="eyebrow">03 / NOTES, IDEAS &amp; PERSPECTIVES</span>
+  <h1>Things I read.<br><em>Thoughts I keep.</em></h1>
+  <p class="blog-intro">
+    A space for articles, ideas, lessons and reflections from books, work and everyday life.
+    Not an expert's verdict—just an ongoing record of what I’m learning and how I see it.
+  </p>
+</header>
+
+<main>
+  <section class="section wrap blog-section">
+    <div class="blog-heading">
+      <h2>Books on my shelf</h2>
+      <p>READING NOTES · MORE TO COME</p>
+    </div>
+    <div class="book-grid">
+      <article class="book-card">
+        <span class="book-kicker">01 / MINDSET</span>
+        <h3>Can’t Hurt Me</h3>
+        <span class="book-author">David Goggins</span>
+        <p>A memoir about accountability, resilience and confronting the limits we place on ourselves.</p>
+        <span class="book-status">PERSONAL NOTES COMING SOON</span>
+      </article>
+      <article class="book-card">
+        <span class="book-kicker">02 / BUSINESS &amp; LEADERSHIP</span>
+        <h3>The Hard Thing About Hard Things</h3>
+        <span class="book-author">Ben Horowitz</span>
+        <p>An unvarnished look at the difficult decisions, uncertainty and realities involved in building and leading a company.</p>
+        <span class="book-status">PERSONAL NOTES COMING SOON</span>
+      </article>
+      <article class="book-card">
+        <span class="book-kicker">03 / SALES &amp; PERSONAL GROWTH</span>
+        <h3>The Greatest Salesman in the World</h3>
+        <span class="book-author">Og Mandino</span>
+        <p>A fable that explores persistence, habits, attitude and the principles behind personal and professional growth.</p>
+        <span class="book-status">PERSONAL NOTES COMING SOON</span>
+      </article>
+    </div>
+    <div class="blog-note">
+      These are starting entries, not finished reviews. I’ll add my own summaries, favourite ideas,
+      disagreements and practical takeaways as I write them.
+    </div>
+  </section>
+
+  <section class="section muted-section">
+    <div class="wrap">
+      <div class="blog-heading">
+        <h2>Articles &amp; thoughts</h2>
+        <p>ESSAYS · OBSERVATIONS · IDEAS</p>
+      </div>
+      <p class="blog-intro">This is where longer-form writing will live—on business, selling, leadership, books, technology and whatever else deserves a closer look.</p>
+      <p class="small-note">The first articles will appear here soon.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <span>© <span data-year></span> S John Paul</span>
+  <a href="index.html">Home ↑</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
