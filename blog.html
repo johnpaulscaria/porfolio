@@ -21,6 +21,15 @@
     .book-card p{font-size:13px;line-height:1.8;color:#b7bbae;margin-top:20px}
     .book-status{margin-top:auto;padding-top:20px;font:9px var(--mono);letter-spacing:1px;color:#929889}
     .blog-note{margin-top:34px;padding:22px 24px;border-left:2px solid var(--lime);background:#171a15;color:#aeb3a5;font-size:13px;line-height:1.8}
+    .reading-notes{margin-top:75px}
+    .review-list{display:grid;gap:18px}
+    .review-card{padding:30px;background:#1c1f19;border:1px solid #353a2e}
+    .review-card .book-kicker{display:block;margin-bottom:14px}
+    .review-card h3{font:600 clamp(23px,3vw,30px)/1.2 var(--display);letter-spacing:-.8px;margin:0 0 8px}
+    .review-meta{font:10px var(--mono);letter-spacing:1px;color:var(--muted);margin-bottom:22px}
+    .review-card p{max-width:850px;font-size:14px;line-height:1.9;color:#c0c4b8;margin:0 0 15px}
+    .review-card p:last-child{margin-bottom:0}
+    .review-quote{padding-left:16px;border-left:2px solid var(--lime);font-style:italic;color:#e0e4d8!important}
     @media(max-width:800px){.book-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:560px){.book-grid{grid-template-columns:1fr}.blog-heading{display:block}.blog-heading p{margin-top:12px}}
   </style>
@@ -125,9 +134,43 @@
       </article>
     </div>
     <div class="blog-note">
-      These are starting entries, not finished reviews. I’ll add my own summaries, favourite ideas,
-      disagreements and practical takeaways as I write them.
+      These notes are my own reflections from reading—not formal reviews. I’m keeping the original perspective and wording, with only light formatting for the page.
     </div>
+
+    <section class="reading-notes">
+      <div class="blog-heading">
+        <h2>What I thought</h2>
+        <p>MY READING NOTES · PERSONAL REFLECTIONS</p>
+      </div>
+      <div class="review-list">
+        <article class="review-card">
+          <span class="book-kicker">01 / MINDSET</span>
+          <h3>Can’t Hurt Me: Master Your Mind and Defy the Odds</h3>
+          <div class="review-meta">DAVID GOGGINS · RATING 4/5 · FINISHED NOVEMBER 2025</div>
+          <p>David Goggins' <em>Can't Hurt Me</em> was one of the first 300+ books that I have read. It was when I was in college, and I saw the book in the hands of one of my friends and started reading it. The first 50+ pages were easy, but since I didn't have a habit of reading every day, I read it slowly, on and off. I would read so many pages when I started, then take a break for weeks and pick it up again whenever I felt like reading.</p>
+          <p>I find non-fiction books more interesting than fiction because we can imagine things much more efficiently while reading, especially when it's an autobiography. Since it's been a long time, there is so much that I don't remember now. But some of the scenes from his life are truly inspiring, and when we see him now, we remember how he was, what he went through, and how he finally achieved something of value in life.</p>
+          <p>I'm not going deep into the book, but it was worth reading and definitely a good first book.</p>
+        </article>
+
+        <article class="review-card">
+          <span class="book-kicker">02 / BUSINESS &amp; LEADERSHIP</span>
+          <h3>The Hard Thing About Hard Things</h3>
+          <div class="review-meta">BEN HOROWITZ · FINISHED FEBRUARY 2025</div>
+          <p>“The Hard Thing About Hard Things” by Ben Horowitz is a book I read mainly because of the hype it had on social media. Suddenly, all the main guys were talking about the book, and that made me want to read it. It's also a kind of biography, like <em>Can't Hurt Me</em>, but this one is more of a business biography.</p>
+          <p>I learned so many things about him, but one thing I noticed was that the book would have been much more relatable if I were in a managerial position or the founder of a business, because I could relate to the situations he talks about, considering that he himself was a founder and the book is based on his experiences.</p>
+          <p>In any case, if I ever become a founder, I definitely have to read it again. But to learn how businesses work and get a fundamental idea of running one, it's definitely a good read. So yes, I would recommend it. But I think I have to read it again to gain a much better perspective, and it's something I'm looking forward to doing.</p>
+        </article>
+
+        <article class="review-card">
+          <span class="book-kicker">03 / FAITH &amp; REASON</span>
+          <h3>God in Us — A Progressive Revelation</h3>
+          <div class="review-meta">DR. MANOJ KUMAR KHATORE · RATING 5/5 · FINISHED DECEMBER 2026</div>
+          <p>The book clears up many fundamental doubts about faith and God through practicality rather than blind answers, which I personally believe only make things more difficult to understand. I think the best way to understand something is to approach it academically and understand it from its fundamentals. This book does that quite well.</p>
+          <p>As a pragmatic person, I find books like this valuable because they provide straightforward, practical answers, especially in this era, 2026, when people are becoming increasingly confused due to a lack of fundamental knowledge. Many are becoming Christians because of social pressure rather than a genuine understanding of Christ and His teachings. It is truly sad to see how these values are being misinterpreted. It feels as though the world is trying to prove that 1 + 1 = 3.</p>
+          <p class="review-quote">A note I saved while reading, page 73: “We all know that a skill is pointless and ability useless unless if we dont have the circumstances to use it. (the free will will be if no use unless there are circumstances to use it.)”</p>
+        </article>
+      </div>
+    </section>
   </section>
 
   <section class="section muted-section">
