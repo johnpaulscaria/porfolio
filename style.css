@@ -334,3 +334,46 @@ button.story-read {
 @media(min-width:901px) {
   .interest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+
+/* Full-width chess interest */
+.interest-chess-wide {
+  grid-column: 1 / -1;
+  min-height: 210px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.65fr);
+  align-items: center;
+  gap: 36px;
+  background: linear-gradient(110deg, #202d24, #20231d 68%) !important;
+}
+.chess-wide-copy { max-width: 620px; }
+.chess-wide-copy .interest-icon { display: block; margin-bottom: 16px; }
+.chess-wide-copy h3 { margin-top: 8px; }
+.chesscom-brand {
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-left: 1px solid #ffffff20;
+  color: #f1f3ed;
+  text-decoration: none;
+}
+.chesscom-brand .chesscom-knight {
+  width: 58px;
+  height: 58px;
+  border-radius: 13px;
+  font-size: 42px;
+}
+.chesscom-brand .chesscom-word { font-size: 27px; }
+.chesscom-caption {
+  margin-top: 3px;
+  color: #a8d36d;
+  font: 9px var(--mono);
+  letter-spacing: 1.2px;
+}
+@media(max-width:620px) {
+  .interest-chess-wide { grid-template-columns: 1fr; gap: 22px; }
+  .chesscom-brand { min-height: 125px; border-left: 0; border-top: 1px solid #ffffff20; padding-top: 22px; }
+}
